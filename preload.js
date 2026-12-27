@@ -1,0 +1,1 @@
+const {contextBridge,ipcRenderer}=require('electron');contextBridge.exposeInMainWorld('kairo',{ready:()=>ipcRenderer.send('ready'),action:(a,id,v)=>ipcRenderer.send('action',a,id,v),onTabs:fn=>ipcRenderer.on('tabs',(_,t,id)=>fn(t,id))});
