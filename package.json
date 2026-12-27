@@ -1,0 +1,28 @@
+{
+  "name": "kairo-browser",
+  "version": "0.1.0",
+  "description": "KAIRO Browser for Windows",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "39.2.0",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "dev.mitsu.kairo",
+    "productName": "KAIRO Browser",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  }
+}
